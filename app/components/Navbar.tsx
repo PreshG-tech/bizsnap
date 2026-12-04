@@ -4,7 +4,7 @@ import Link from 'next/link'
 
 const Navbar = () => {
   return (
-    <nav className='bg-white h-14 sm:h-15 mt-3 sm:mt-5 p-2 flex flex-row items-center sticky top-0 w-[95%] rounded-xl border justify-between border-gray-200 mx-auto shadow-xl gap-1'>
+    <nav className='bg-white h-14 sm:h-15 mt-3 sm:mt-5 p-2 flex flex-row items-center sticky top-0 z-20    w-[95%] rounded-xl border justify-between border-gray-200 mx-auto shadow-xl gap-1'>
 
       <div className='text-lg sm:text-2xl text-[#0A2A5E] shrink-0'>
         <p>BizSnap.</p>
@@ -16,8 +16,8 @@ const Navbar = () => {
           <Link href='/'>Home</Link>
         </li>
 
-        <li href='/'>Disover</li>
-        <li href='/'>About</li>
+        <li ><Link href='/'>Disover</Link></li>
+        <li ><Link href='/'>About</Link></li>
        
       </ul>
 

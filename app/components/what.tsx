@@ -1,77 +1,83 @@
 import React from 'react'
-import { Store, Users } from 'lucide-react'
+import {Search} from 'lucide-react'
 
-const What = () => {
-  return (
-    <section className='flex flex-col items-center p-5 sm:p-8 md:p-10 gap-8 md:gap-10 w-full'>
-      <div className='flex justify-center text-center'>
-        <p className='text-2xl sm:text-3xl md:text-4xl text-blue-600 font-bold font-poppins'>
-          What Brings You to BizSnap?
-        </p>
-      </div>
-          {/*first card */}
-      <div className='flex flex-col sm:flex-row justify-center items-center gap-6 md:gap-10 w-full px-2 sm:px-4'>
+const what = () => {
+  return (<section className="relative bg-white overflow-hidden">
+  
 
-        <div className='w-full max-w-md min-h-[280px] p-4 sm:p-5 rounded-2xl border shadow-md bg-blue-100 flex flex-row gap-2 overflow-hidden'>
-
-          <div className='flex flex-col gap-4 sm:gap-5 w-1/2 min-w-0'>
-            <Store size={45} className='text-blue-900 sm:w-[60px] sm:h-[60px]' />
-
-            <p className='text-xl sm:text-2xl text-blue-950'>
-              I'm a Business Owner
-            </p>
-
-            <p className='text-sm sm:text-base'>
-              Showcase your work and reach more customers.
-            </p>
-
-            <button className='text-white bg-blue-900 p-2 rounded-2xl text-xs sm:text-sm'>
-              Join as Business Owner
-            </button>
-          </div>
-
-          <div className='w-1/2 min-w-0 flex items-center justify-center'>
-            <img
-              src="/businessman.jpg"
-              alt="Business owner"
-              className='w-full h-full min-h-[240px] object-cover rounded-r-2xl'
-            />
-          </div>
-        </div>
-       
+    <div className="relative bg-gradient-to-r from-indigo-600 to-purple-600 text-white pt-16 pb-36 md:pb-48">
+      <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 items-center gap-8">
         
-        <div className='w-full max-w-md min-h-[280px] p-4 sm:p-5 rounded-2xl border shadow-md bg-blue-100 flex flex-row gap-2 overflow-hidden'>
-
-          <div className='flex flex-col gap-4 sm:gap-5 w-1/2 min-w-0'>
-            <Users size={45} className='text-blue-900 sm:w-[60px] sm:h-[60px]' />
-
-            <p className='text-xl sm:text-2xl text-blue-950'>
-            I'm a Customer
-            </p>
-
-            <p className='text-sm sm:text-base'>
-            Discover businesses and find the services you need
-            </p>
-
-            <button className='text-white bg-blue-900 p-2 rounded-2xl text-xs sm:text-sm'>
-              Explore Businesses
-            </button>
+  \
+        <div className="flex justify-center">
+          <div className="w-64 h-64 rounded-full bg-orange-400/20 flex items-center justify-center border-2 border-white/30">
+            <span className="text-sm text-white/80">[Your Woman + Laptop Image]</span>
           </div>
-
-          <div className='w-1/2 min-w-0 flex items-center justify-center'>
-            <img
-              src="/customer.jpg"
-              alt="Business owner"
-              className='w-full h-full min-h-[240px] object-cover rounded-r-2xl'
-            />
-          </div>
-
         </div>
-
+  
+        <div>
+          <h1 className="text-4xl md:text-5xl font-bold leading-tight">
+            Find any Business in the World with BizSnap
+          </h1>
+          <p className="mt-4 text-indigo-100 text-sm md:text-base">
+          Discover Businesses. Explore Their Work. Connect With Confidence. 
+          </p>
+          <button className="mt-6 px-6 py-3 bg-white/20 hover:bg-white/30 rounded-lg font-medium transition">
+            Get Started
+          </button>
+        </div>
+      </div>
+  
+      
+      <div className="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+        <svg className="relative block w-full h-24 md:h-36" viewBox="0 0 1440 320" preserveAspectRatio="none">
+          <path 
+            fill="#ffffff" 
+            d="M0,128L80,149.3C160,171,320,213,480,213.3C640,213,800,171,960,165.3C1120,160,1280,192,1360,208L1440,224L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z">
+          </path>
+        </svg>
+      </div>
+    </div>
+  
+  
+    <div className="relative z-10 max-w-4xl mx-auto px-6 -mt-16 md:-mt-24 pb-16">
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+        
+       
+        <div className="bg-white rounded-xl shadow-lg p-6 text-center border border-gray-100">
+          <div className="w-10 h-10 mx-auto mb-3 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center font-bold">
+            <Search size={18} />
           </div>
-          
-    </section>
+          <h3 className="text-xl font-bold text-indigo-600">Discover</h3>
+          <p className="text-xs text-gray-500 mt-1">Find businesses around you.</p>
+        </div>
+  
+       
+        <div className="bg-white rounded-xl shadow-lg p-6 text-center border border-gray-100">
+          <div className="w-10 h-10 mx-auto mb-3 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center font-bold">
+            👥
+          </div>
+          <h3 className="text-xl font-bold text-indigo-600">Explore</h3>
+          <p className="text-xs text-gray-500 mt-1">View their works and services</p>
+        </div>
+  
+     
+        <div className="bg-white rounded-xl shadow-lg p-6 text-center border border-gray-100">
+          <div className="w-10 h-10 mx-auto mb-3 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center font-bold">
+            🌐
+          </div>
+          <h3 className="text-xl font-bold text-indigo-600">Connect</h3>
+          <p className="text-xs text-gray-500 mt-1">Contac the business and Seal the deal</p>
+        </div>
+  
+      </div>
+    </div>
+  
+  </section>
+  
+   
   )
 }
 
-export default What
+export default what
+
