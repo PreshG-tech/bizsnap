@@ -13,7 +13,7 @@ const Page = () => {
       <Navbar />
       <Hero />
       <What />
-      <Hiw/>\
+      <Hiw/>
       
     </>
      
