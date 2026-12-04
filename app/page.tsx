@@ -5,6 +5,8 @@ import Navbar from './components/Navbar'
 import Hero from './components/hero'
 import What from './components/what'
 import Hiw from './components/hiw'
+import Business from './components/business'
+import Getstart from './components/getstart'
 
 
 const Page = () => {
@@ -13,7 +15,9 @@ const Page = () => {
       <Navbar />
       <Hero />
       <What />
-      <Hiw/>
+      <Hiw />
+      <Business/>
+      
       
     </>
      

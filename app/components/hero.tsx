@@ -19,9 +19,7 @@ const Hero = () => {
           <p className='text-gray-800 font-bold text-sm sm:text-base leading-relaxed text-center md:text-left'>
             Discover Businesses. Explore Their Work. Connect With Confidence.
 
-            Looking for a reliable business or service? BizSnap makes it easier to discover businesses around you, explore what they offer, see their work and connect with the people behind them.
-
-            From everyday services to unique businesses, find what you need in one place.
+           
           </p>
 
           {/* Search area */}

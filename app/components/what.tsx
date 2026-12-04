@@ -5,24 +5,26 @@ const what = () => {
   return (<section className="relative bg-white overflow-hidden">
   
 
-    <div className="relative bg-gradient-to-r from-indigo-600 to-purple-600 text-white pt-16 pb-36 md:pb-48">
-      <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 items-center gap-8">
+    <div className="relative bg-gradient-to-r from-indigo-600 via-blue-900 to-purple-900 text-white pt-16 pb-36 md:pb-48">
+      <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 items-center gap-2">
         
-  \
-        <div className="flex justify-center">
-          <div className="w-64 h-64 rounded-full bg-orange-400/20 flex items-center justify-center border-2 border-white/30">
-            <span className="text-sm text-white/80">[Your Woman + Laptop Image]</span>
+      <div className="flex justify-center w-[280px]">
+          <div className=" flex items-center   border-white/30">
+           <img src="/smartphone.png" alt="" />
           </div>
         </div>
+       
   
         <div>
           <h1 className="text-4xl md:text-5xl font-bold leading-tight">
-            Find any Business in the World with BizSnap
+          Not just a search. A whole world of businesses to discover.
+
           </h1>
           <p className="mt-4 text-indigo-100 text-sm md:text-base">
-          Discover Businesses. Explore Their Work. Connect With Confidence. 
+          Explore local businesses, see what they offer, discover their latest updates and connect directly with the people behind them.
+
           </p>
-          <button className="mt-6 px-6 py-3 bg-white/20 hover:bg-white/30 rounded-lg font-medium transition">
+          <button className="mt-6 px-6 py-3 bg-white/20 hover:bg-white/30 rounded-lg font-medium transition hover:cursor-pointer">
             Get Started
           </button>
         </div>
